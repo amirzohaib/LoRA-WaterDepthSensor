@@ -1,0 +1,163 @@
+﻿project:
+  packs:
+    - pack: Keil::STM32F1xx_DFP@^2.2.0
+  setups:
+    - setup: Options for Master
+      for-context: +Master
+      add-path:
+        - ../Core
+        - ../Driver
+        - ../Main
+        - ../SDK/CMSIS/Include
+        - ../SDK/CMSIS/Device/ST/STM32F1xx/Include
+        - ../SDK/STM32F1xx_HAL_Driver/Inc
+        - ../SDK/STM32F1xx_HAL_Driver/Src
+        - ../quequ
+        - ../LR_driver/src
+        - ../LR_driver
+      debug: "on"
+      define:
+        - USE_HAL_DRIVER
+        - STM32F103xB
+        - WATER_DEPTH_MASTER
+      misc:
+        - C:
+            - -std=c99
+          C-CPP:
+            - -fno-rtti
+            - -funsigned-char
+            - -fshort-enums
+            - -fshort-wchar
+            - -ffunction-sections
+            - -Wall
+            - -Wextra
+            - -Wno-packed
+            - -Wno-reserved-id-macro
+            - -Wno-unused-macros
+            - -Wno-documentation-unknown-command
+            - -Wno-documentation
+            - -Wno-license-management
+            - -Wno-parentheses-equality
+          CPP:
+            - -xc++
+            - -std=c++98
+            - -fno-exceptions
+          ASM:
+            - -masm=auto
+          Link:
+            - --map
+            - --load_addr_map_info
+            - --xref
+            - --callgraph
+            - --symbols
+            - --info sizes
+            - --info totals
+            - --info unused
+            - --info veneers
+            - --strict
+            - --summary_stderr
+            - --info summarysizes
+    - setup: Options for Slave
+      for-context: +Slave
+      add-path:
+        - ../Core
+        - ../Driver
+        - ../Main
+        - ../SDK/CMSIS/Include
+        - ../SDK/CMSIS/Device/ST/STM32F1xx/Include
+        - ../SDK/STM32F1xx_HAL_Driver/Inc
+        - ../SDK/STM32F1xx_HAL_Driver/Src
+        - ../quequ
+        - ../LR_driver/src
+        - ../LR_driver
+      debug: "on"
+      define:
+        - USE_HAL_DRIVER
+        - STM32F103xB
+        - WATER_DEPTH_SLAVE
+      misc:
+        - C:
+            - -std=c99
+          C-CPP:
+            - -fno-rtti
+            - -funsigned-char
+            - -fshort-enums
+            - -fshort-wchar
+            - -ffunction-sections
+            - -Wall
+            - -Wextra
+            - -Wno-packed
+            - -Wno-reserved-id-macro
+            - -Wno-unused-macros
+            - -Wno-documentation-unknown-command
+            - -Wno-documentation
+            - -Wno-license-management
+            - -Wno-parentheses-equality
+          CPP:
+            - -xc++
+            - -std=c++98
+            - -fno-exceptions
+          ASM:
+            - -masm=auto
+          Link:
+            - --map
+            - --load_addr_map_info
+            - --xref
+            - --callgraph
+            - --symbols
+            - --info sizes
+            - --info totals
+            - --info unused
+            - --info veneers
+            - --strict
+            - --summary_stderr
+            - --info summarysizes
+  linker:
+    - script: WaterDepth_Master.sct
+      for-context: +Master
+    - script: WaterDepth_Slave.sct
+      for-context: +Slave
+  groups:
+    - group: Main
+      files:
+        - file: ../Main/main.c
+    - group: Core
+      files:
+        - file: ../Core/stm32f1xx_it.c
+        - file: ../Core/stm32f1xx_clk.c
+        - file: ../Core/stm32f1xx_hal_conf.h
+        - file: ../Core/system_stm32f1xx.c
+        - file: ../Core/startup_stm32f103xb.s
+    - group: Driver
+      files:
+        - file: ../Driver/driver_usart.c
+        - file: ../Driver/driver_spi.c
+        - file: ../Driver/driver_key.c
+        - file: ../Driver/driver_timer.c
+    - group: SDK
+      files:
+        - file: ../SDK/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c
+        - file: ../SDK/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c
+        - file: ../SDK/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c
+        - file: ../SDK/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c
+        - file: ../SDK/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c
+        - file: ../SDK/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_usart.c
+        - file: ../SDK/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c
+        - file: ../SDK/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c
+        - file: ../SDK/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c
+        - file: ../SDK/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c
+        - file: ../SDK/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c
+    - group: LR
+      files:
+        - file: ../LR_driver/src/lr_fhss_mac.c
+        - file: ../LR_driver/src/sx126x.c
+        - file: ../LR_driver/src/sx126x_driver_version.c
+        - file: ../LR_driver/src/sx126x_hal.c
+        - file: ../LR_driver/src/sx126x_lr_fhss.c
+        - file: ../LR_driver/UserConfig.c
+    - group: queue
+      files:
+        - file: ../quequ/myqueue.c
+
+
+
