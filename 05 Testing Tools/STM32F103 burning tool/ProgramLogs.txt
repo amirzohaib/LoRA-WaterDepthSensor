@@ -1,0 +1,37 @@
+[2026-11-15 15:36:Program Success:50FF6B065055834930351367 C:\Users\User\Downloads\LoRaWANModule\09 Water Depth Keil\LR20&30-900\Project\PortableBuild\Slave\WaterDepth.hex
+[2026-11-15 15:50:Program Success:50FF6B065055834930351367 C:\Users\User\Downloads\LoRaWANModule\07 Programming code demonstration\LR20&30-900\LR20&30-900\LR20&30-900\Project\Objects\DX_TESET.hex
+[2026-11-15 16:08:Program Success:50FF6B065055834930351367 C:\Users\User\Documents\Slave\WaterDepth.hex
+[2026-11-15 16:46:Program Success:50FF6B065055834930351367 F:\LoRaWANModule\FlashTestBuild\LR30_FlashTest.hex
+[2026-11-15 17:01:Program Success:50FF6B065055834930351367 F:\LoRaWANModule\Slave\WaterDepth.hex
+[2026-11-15 17:02:Program Success:50FF6B065055834930351367 F:\LoRaWANModule\Slave\WaterDepth.hex
+[2026-11-15 17:10:Program Success:50FF6B065055834930351367 F:\LoRaWANModule\Slave\WaterDepth.hex
+[2026-11-15 17:25:Program Success:50FF6B065055834930351367 F:\Slave\WaterDepth.hex
+[2026-11-15 17:33:Program Success:50FF6B065055834930351367 F:\PortableBuild\Slave\WaterDepth.hex
+[2026-11-15 17:42:Program Success:50FF6B065055834930351367 F:\PortableBuild\Slave\WaterDepth.hex
+[2026-11-15 18:34:Program Success:50FF6B065055834930351367 F:\PortableBuild\Slave\WaterDepth.hex
+[2026-11-15 19:10:Program Success:50FF6B065055834930351367 C:\Users\User\Documents\PortableBuild\Slave\WaterDepth.hex
+[2026-11-15 19:22:Program Success:50FF6B065055834930351367 F:\PortableBuild\Slave\WaterDepth.hex
+[2026-11-15 19:33:Program Success:50FF6B065055834930351367 F:\PortableBuild\Slave\WaterDepth.hex
+[2026-11-15 19:34:Program Success:51FF6E067189495233161287 F:\PortableBuild\Master\WaterDepth.hex
+[2026-11-15 19:46:Program Success:51FF6E067189495233161287 F:\PortableBuild\Master\WaterDepth.hex
+[2026-11-15 19:46:Program Success:50FF6B065055834930351367 F:\PortableBuild\Slave\WaterDepth.hex
+[2026-11-15 20:02:Program Success:50FF6B065055834930351367 F:\PortableBuild\Slave\WaterDepth.hex
+[2026-11-15 20:02:Program Success:51FF6E067189495233161287 F:\PortableBuild\Master\WaterDepth.hex
+[2026-11-15 20:32:Program Success:51FF6E067189495233161287 F:\PortableBuild\Master\WaterDepth.hex
+[2026-11-15 20:33:Program Success:50FF6B065055834930351367 F:\PortableBuild\Slave\WaterDepth.hex
+[2026-11-25 22:22:Program Success:51FF6E067189495233161287 C:\Users\User\Documents\PortableBuild\Master\WaterDepth.hex
+[2026-11-25 22:25:Program Logs is not Free Function,Pls Register!!!
+[2026-11-26 18:34:Program Success:51FF6E067189495233161287 C:\Users\User\Documents\PortableBuild\Master\WaterDepth.hex
+[2026-11-26 18:36:Program Success:50FF6B065055834930351367 C:\Users\User\Documents\PortableBuild\Slave\WaterDepth.hex
+[2026-11-26 18:54:Program Success:50FF6B065055834930351367 C:\Users\User\Documents\PortableBuild\Slave\WaterDepth.hex
+[2026-11-26 18:55:Program Success:50FF6B065055834930351367 C:\Users\User\Documents\PortableBuild\Master\WaterDepth.hex
+[2026-11-26 18:56:Program Success:50FF6B065055834930351367 C:\Users\User\Documents\PortableBuild\Slave\WaterDepth.hex
+[2026-11-26 18:56:Program Success:51FF6E067189495233161287 C:\Users\User\Documents\PortableBuild\Master\WaterDepth.hex
+[2026-11-29 00:07:Program Success:51FF6E067189495233161287 C:\Users\User\Downloads\DX-LR30-900Mhz Development & User Information\DX-LR30-900Mhz Development & User Information\09 Water Depth Keil\LR20&30-900\Project\PortableBuild\Master\WaterDepth.hex
+[2026-11-29 00:08:Program Success:50FF6B065055834930351367 C:\Users\User\Downloads\DX-LR30-900Mhz Development & User Information\DX-LR30-900Mhz Development & User Information\09 Water Depth Keil\LR20&30-900\Project\PortableBuild\Slave\WaterDepth.hex
+[2026-11-29 00:18:Program Success:51FF6E067189495233161287 C:\Users\User\Downloads\DX-LR30-900Mhz Development & User Information\DX-LR30-900Mhz Development & User Information\09 Water Depth Keil\LR20&30-900\Project\PortableBuild\Master\WaterDepth.hex
+[2026-11-29 00:19:Program Success:50FF6B065055834930351367 C:\Users\User\Downloads\DX-LR30-900Mhz Development & User Information\DX-LR30-900Mhz Development & User Information\09 Water Depth Keil\LR20&30-900\Project\PortableBuild\Slave\WaterDepth.hex
+[2026-11-29 00:25:Program Success:51FF6E067189495233161287 C:\Users\User\Downloads\DX-LR30-900Mhz Development & User Information\DX-LR30-900Mhz Development & User Information\09 Water Depth Keil\LR20&30-900\Project\PortableBuild\Master\WaterDepth.hex
+[2026-11-29 00:26:Program Success:50FF6B065055834930351367 C:\Users\User\Downloads\DX-LR30-900Mhz Development & User Information\DX-LR30-900Mhz Development & User Information\09 Water Depth Keil\LR20&30-900\Project\PortableBuild\Slave\WaterDepth.hex
+[2026-11-29 00:30:Program Success:50FF6B065055834930351367 C:\Users\User\Downloads\DX-LR30-900Mhz Development & User Information\DX-LR30-900Mhz Development & User Information\09 Water Depth Keil\LR20&30-900\Project\PortableBuild\Slave\WaterDepth.hex
+[2026-11-29 00:31:Program Success:51FF6E067189495233161287 C:\Users\User\Downloads\DX-LR30-900Mhz Development & User Information\DX-LR30-900Mhz Development & User Information\09 Water Depth Keil\LR20&30-900\Project\PortableBuild\Master\WaterDepth.hex
